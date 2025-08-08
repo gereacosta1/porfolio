@@ -87,3 +87,69 @@
     height: 200px;
     border-radius: 20px;
 }
+
+.historia{
+    padding: 1.5rem;
+    background-color: lightgray;
+    border-radius: 20px;
+    margin: 20px;
+    text-align: center;
+}
+
+.historia h2{
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: purple;
+    padding: 0.5rem;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.formulario label{
+    font-size: 1.2rem;
+    color: black;
+    background-color: lightyellow;
+    padding: 0.5rem;
+    border-radius: 35px;
+}
+
+.formulario button{
+    padding: 0.5rem 1rem;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.footer{
+    text-align: center;
+    padding: 1.5rem;
+    color: white;
+    font-size: 1.2rem;
+    margin: 15px;
+}
+
+.footer h3{
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: blueviolet;
+}
+
+.footer h3:hover{
+    color: blue;
+}
+
+.footer a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
